@@ -1,0 +1,27 @@
+{
+  "tool": "select_repository",
+  "args": {
+    "path": "<REPO>"
+  },
+  "capturedAt": "2026-11-18T07:42:26.591Z",
+  "durationMs": 17,
+  "ok": true,
+  "response": {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"selected\": \"<REPO>\"\n}"
+        }
+      ],
+      "structuredContent": {
+        "ok": true,
+        "result": {
+          "selected": "<REPO>"
+        }
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 6
+  }
+}

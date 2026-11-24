@@ -1,0 +1,44 @@
+{
+  "tool": "get_context_delta",
+  "args": {
+    "contextSessionId": "ctx_1527ebff4d8e4289bb066a5cb5f60fb8",
+    "requirement": "Add a formatter for user names"
+  },
+  "capturedAt": "2026-11-18T07:42:31.200Z",
+  "durationMs": 627,
+  "ok": true,
+  "response": {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"previousSessionId\": \"ctx_1527ebff4d8e4289bb066a5cb5f60fb8\",\n  \"currentSessionId\": \"ctx_865d88c4671c49cc8c27e0cc0de692f6\",\n  \"unchanged\": [\n    \"file:config/defaults.json\",\n    \"symbol:config/defaults.json:greeting:1\"\n  ],\n  \"changed\": [],\n  \"added\": [\n    \"symbol:config/defaults.json:limits:1\"\n  ],\n  \"removed\": [\n    \"file:src/index.ts\",\n    \"symbol:src/index.ts:DEFAULT_GREETING:24\",\n    \"symbol:src/index.ts:GreetingOptions:3\",\n    \"symbol:src/index.ts:greet:14\"\n  ],\n  \"context\": \"FILE config/defaults.json\\nRelevance: 0.050\\nReason: related project context\\nSymbols: greeting, limits\\n\\nSOURCE config/defaults.json:1-1\\n{\\n\\nSOURCE config/defaults.json:1-1\\n{\"\n}"
+        }
+      ],
+      "structuredContent": {
+        "ok": true,
+        "result": {
+          "previousSessionId": "ctx_1527ebff4d8e4289bb066a5cb5f60fb8",
+          "currentSessionId": "ctx_865d88c4671c49cc8c27e0cc0de692f6",
+          "unchanged": [
+            "file:config/defaults.json",
+            "symbol:config/defaults.json:greeting:1"
+          ],
+          "changed": [],
+          "added": [
+            "symbol:config/defaults.json:limits:1"
+          ],
+          "removed": [
+            "file:src/index.ts",
+            "symbol:src/index.ts:DEFAULT_GREETING:24",
+            "symbol:src/index.ts:GreetingOptions:3",
+            "symbol:src/index.ts:greet:14"
+          ],
+          "context": "FILE config/defaults.json\nRelevance: 0.050\nReason: related project context\nSymbols: greeting, limits\n\nSOURCE config/defaults.json:1-1\n{\n\nSOURCE config/defaults.json:1-1\n{"
+        }
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 21
+  }
+}

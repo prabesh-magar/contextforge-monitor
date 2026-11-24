@@ -1,0 +1,42 @@
+{
+  "tool": "get_git_context",
+  "args": {},
+  "capturedAt": "2026-11-18T07:42:29.715Z",
+  "durationMs": 198,
+  "ok": true,
+  "response": {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"repositoryRoot\": \"<REPO>\",\n  \"branch\": \"main\",\n  \"head\": \"2aa5a8a077cddd8b3e5f97e700647cbd420eb2a6\",\n  \"status\": {\n    \"staged\": [],\n    \"unstaged\": [],\n    \"untracked\": [],\n    \"changed\": []\n  },\n  \"changedSinceBase\": [],\n  \"commitsSinceBase\": [\n    {\n      \"hash\": \"2aa5a8a077cddd8b3e5f97e700647cbd420eb2a6\",\n      \"author\": \"Contract Fixture\",\n      \"timestamp\": \"2026-01-01T00:00:00Z\",\n      \"subject\": \"Initial fixture\"\n    }\n  ]\n}"
+        }
+      ],
+      "structuredContent": {
+        "ok": true,
+        "result": {
+          "repositoryRoot": "<REPO>",
+          "branch": "main",
+          "head": "2aa5a8a077cddd8b3e5f97e700647cbd420eb2a6",
+          "status": {
+            "staged": [],
+            "unstaged": [],
+            "untracked": [],
+            "changed": []
+          },
+          "changedSinceBase": [],
+          "commitsSinceBase": [
+            {
+              "hash": "2aa5a8a077cddd8b3e5f97e700647cbd420eb2a6",
+              "author": "Contract Fixture",
+              "timestamp": "2026-01-01T00:00:00Z",
+              "subject": "Initial fixture"
+            }
+          ]
+        }
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 17
+  }
+}

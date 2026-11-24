@@ -1,0 +1,57 @@
+{
+  "tool": "find_similar_implementations",
+  "args": {
+    "requirement": "format a user name",
+    "limit": 5
+  },
+  "capturedAt": "2026-11-18T07:42:31.400Z",
+  "durationMs": 199,
+  "ok": true,
+  "response": {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "[\n  {\n    \"path\": \"docs/notes.md\",\n    \"line\": 3,\n    \"preview\": \"`Greeter` is the main entry point. It delegates name formatting to `formatName` in `src/utils.ts`.\",\n    \"score\": 0.8888888888888888\n  },\n  {\n    \"path\": \"src/index.ts\",\n    \"line\": 15,\n    \"preview\": \"const base = `Hello, ${formatName(this.name)}`;\",\n    \"score\": 0.6666666666666666\n  },\n  {\n    \"path\": \"src/utils.ts\",\n    \"line\": 1,\n    \"preview\": \"export function formatName(value: string): string {\",\n    \"score\": 0.4444444444444444\n  },\n  {\n    \"path\": \"config/defaults.json\",\n    \"line\": 3,\n    \"preview\": \"\\\"defaultName\\\": \\\"world\\\",\",\n    \"score\": 0.2222222222222222\n  },\n  {\n    \"path\": \"package.json\",\n    \"line\": 2,\n    \"preview\": \"\\\"name\\\": \\\"sample-repo\\\",\",\n    \"score\": 0.2222222222222222\n  }\n]"
+        }
+      ],
+      "structuredContent": {
+        "ok": true,
+        "result": [
+          {
+            "path": "docs/notes.md",
+            "line": 3,
+            "preview": "`Greeter` is the main entry point. It delegates name formatting to `formatName` in `src/utils.ts`.",
+            "score": 0.8888888888888888
+          },
+          {
+            "path": "src/index.ts",
+            "line": 15,
+            "preview": "const base = `Hello, ${formatName(this.name)}`;",
+            "score": 0.6666666666666666
+          },
+          {
+            "path": "src/utils.ts",
+            "line": 1,
+            "preview": "export function formatName(value: string): string {",
+            "score": 0.4444444444444444
+          },
+          {
+            "path": "config/defaults.json",
+            "line": 3,
+            "preview": "\"defaultName\": \"world\",",
+            "score": 0.2222222222222222
+          },
+          {
+            "path": "package.json",
+            "line": 2,
+            "preview": "\"name\": \"sample-repo\",",
+            "score": 0.2222222222222222
+          }
+        ]
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 22
+  }
+}

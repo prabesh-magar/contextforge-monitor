@@ -1,0 +1,45 @@
+{
+  "tool": "benchmark_record_run",
+  "args": {
+    "taskId": "task_contract_fixture",
+    "model": "unknown",
+    "provider": "cursor",
+    "startedAt": "2026-11-18T07:42:31.404Z",
+    "completedAt": "2026-11-18T07:42:31.404Z",
+    "durationMs": 100,
+    "benchmarkStatus": "completed",
+    "id": "run_contract_contextforge",
+    "mode": "CONTEXTFORGE",
+    "contextSessionId": "ctx_1527ebff4d8e4289bb066a5cb5f60fb8"
+  },
+  "capturedAt": "2026-11-18T07:42:31.408Z",
+  "durationMs": 1,
+  "ok": true,
+  "response": {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"id\": \"run_contract_contextforge\",\n  \"taskId\": \"task_contract_fixture\",\n  \"mode\": \"CONTEXTFORGE\",\n  \"contextSessionId\": \"ctx_1527ebff4d8e4289bb066a5cb5f60fb8\",\n  \"model\": \"unknown\",\n  \"provider\": \"cursor\",\n  \"startedAt\": \"2026-11-18T07:42:31.404Z\",\n  \"completedAt\": \"2026-11-18T07:42:31.404Z\",\n  \"durationMs\": 100,\n  \"benchmarkStatus\": \"completed\"\n}"
+        }
+      ],
+      "structuredContent": {
+        "ok": true,
+        "result": {
+          "id": "run_contract_contextforge",
+          "taskId": "task_contract_fixture",
+          "mode": "CONTEXTFORGE",
+          "contextSessionId": "ctx_1527ebff4d8e4289bb066a5cb5f60fb8",
+          "model": "unknown",
+          "provider": "cursor",
+          "startedAt": "2026-11-18T07:42:31.404Z",
+          "completedAt": "2026-11-18T07:42:31.404Z",
+          "durationMs": 100,
+          "benchmarkStatus": "completed"
+        }
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 27
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "tool": "search_symbols",
+  "args": {
+    "query": "Greeter",
+    "limit": 5
+  },
+  "capturedAt": "2026-11-18T07:42:28.027Z",
+  "durationMs": 211,
+  "ok": true,
+  "response": {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "[\n  {\n    \"id\": 14,\n    \"name\": \"Greeter\",\n    \"kind\": \"class\",\n    \"startLine\": 7,\n    \"endLine\": 18,\n    \"signature\": \"export class Greeter\",\n    \"parentName\": null,\n    \"exported\": true,\n    \"hash\": \"511bf1c7ae871b9251dc5e5ed644001b0f481d400662ad4263394c2acc8da82b\",\n    \"fileId\": 6,\n    \"filePath\": \"src/index.ts\"\n  },\n  {\n    \"id\": 17,\n    \"name\": \"createGreeter\",\n    \"kind\": \"function\",\n    \"startLine\": 20,\n    \"endLine\": 22,\n    \"signature\": \"export function createGreeter(name: string): Greeter\",\n    \"parentName\": null,\n    \"exported\": true,\n    \"hash\": \"19e9c5a21f48194743018e1119d9cde04aa81640b974cf931930c4db1f85f6be\",\n    \"fileId\": 6,\n    \"filePath\": \"src/index.ts\"\n  }\n]"
+        }
+      ],
+      "structuredContent": {
+        "ok": true,
+        "result": [
+          {
+            "id": 14,
+            "name": "Greeter",
+            "kind": "class",
+            "startLine": 7,
+            "endLine": 18,
+            "signature": "export class Greeter",
+            "parentName": null,
+            "exported": true,
+            "hash": "511bf1c7ae871b9251dc5e5ed644001b0f481d400662ad4263394c2acc8da82b",
+            "fileId": 6,
+            "filePath": "src/index.ts"
+          },
+          {
+            "id": 17,
+            "name": "createGreeter",
+            "kind": "function",
+            "startLine": 20,
+            "endLine": 22,
+            "signature": "export function createGreeter(name: string): Greeter",
+            "parentName": null,
+            "exported": true,
+            "hash": "19e9c5a21f48194743018e1119d9cde04aa81640b974cf931930c4db1f85f6be",
+            "fileId": 6,
+            "filePath": "src/index.ts"
+          }
+        ]
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 10
+  }
+}

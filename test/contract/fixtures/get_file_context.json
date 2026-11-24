@@ -1,0 +1,36 @@
+{
+  "tool": "get_file_context",
+  "args": {
+    "path": "src/index.ts",
+    "query": "greet",
+    "surroundingLines": 5
+  },
+  "capturedAt": "2026-11-18T07:42:28.432Z",
+  "durationMs": 209,
+  "ok": true,
+  "response": {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"path\": \"src/index.ts\",\n  \"sections\": [\n    {\n      \"startLine\": 1,\n      \"endLine\": 25,\n      \"content\": \"import { formatName } from \\\"./utils.js\\\";\\n\\nexport interface GreetingOptions {\\n  excited?: boolean;\\n}\\n\\nexport class Greeter {\\n  private readonly name: string;\\n\\n  constructor(name: string) {\\n    this.name = name;\\n  }\\n\\n  greet(options: GreetingOptions = {}): string {\\n    const base = `Hello, ${formatName(this.name)}`;\\n    return options.excited ? `${base}!` : `${base}.`;\\n  }\\n}\\n\\nexport function createGreeter(name: string): Greeter {\\n  return new Greeter(name);\\n}\\n\\nexport const DEFAULT_GREETING = \\\"Hello, world.\\\";\\n\"\n    }\n  ]\n}"
+        }
+      ],
+      "structuredContent": {
+        "ok": true,
+        "result": {
+          "path": "src/index.ts",
+          "sections": [
+            {
+              "startLine": 1,
+              "endLine": 25,
+              "content": "import { formatName } from \"./utils.js\";\n\nexport interface GreetingOptions {\n  excited?: boolean;\n}\n\nexport class Greeter {\n  private readonly name: string;\n\n  constructor(name: string) {\n    this.name = name;\n  }\n\n  greet(options: GreetingOptions = {}): string {\n    const base = `Hello, ${formatName(this.name)}`;\n    return options.excited ? `${base}!` : `${base}.`;\n  }\n}\n\nexport function createGreeter(name: string): Greeter {\n  return new Greeter(name);\n}\n\nexport const DEFAULT_GREETING = \"Hello, world.\";\n"
+            }
+          ]
+        }
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 12
+  }
+}

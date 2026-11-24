@@ -1,0 +1,91 @@
+{
+  "tool": "prepare_context",
+  "args": {
+    "requirement": "Add a formatter for user names in the greeting flow",
+    "maxTokens": 2000,
+    "format": "json"
+  },
+  "capturedAt": "2026-11-18T07:42:27.612Z",
+  "durationMs": 600,
+  "ok": true,
+  "response": {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"contextSessionId\": \"ctx_1527ebff4d8e4289bb066a5cb5f60fb8\",\n  \"requirement\": \"Add a formatter for user names in the greeting flow\",\n  \"classifications\": [\n    \"feature\"\n  ],\n  \"contextLevel\": 2,\n  \"branch\": \"main\",\n  \"head\": \"2aa5a8a077cddd8b3e5f97e700647cbd420eb2a6\",\n  \"selectedFiles\": [\n    {\n      \"path\": \"src/index.ts\",\n      \"score\": 0.25,\n      \"reasons\": [\n        \"matches requirement terms\",\n        \"contains matching symbols\",\n        \"participates in relevant dependencies\"\n      ],\n      \"symbols\": [\n        \"DEFAULT_GREETING\",\n        \"Greeter\",\n        \"GreetingOptions\",\n        \"base\",\n        \"createGreeter\",\n        \"greet\"\n      ],\n      \"isTest\": false,\n      \"hash\": \"52e8777207da0e13b07ffe13c3e7d8e3af097007cdb5bff8967339ef7274ea7b\"\n    },\n    {\n      \"path\": \"config/defaults.json\",\n      \"score\": 0.08333333333333334,\n      \"reasons\": [\n        \"matches requirement terms\",\n        \"contains matching symbols\"\n      ],\n      \"symbols\": [\n        \"greeting\",\n        \"limits\"\n      ],\n      \"isTest\": false,\n      \"hash\": \"49c1925bd029445ed5cf1b8e727231da656b08a338a3b5daa7cd02b78e9eff85\"\n    }\n  ],\n  \"selectedSymbols\": [\n    \"DEFAULT_GREETING\",\n    \"greet\",\n    \"GreetingOptions\",\n    \"greeting\"\n  ],\n  \"context\": \"{\\n  \\\"contextSessionId\\\": \\\"ctx_1527ebff4d8e4289bb066a5cb5f60fb8\\\",\\n  \\\"requirement\\\": \\\"Add a formatter for user names in the greeting flow\\\",\\n  \\\"classifications\\\": [\\n    \\\"feature\\\"\\n  ],\\n  \\\"contextLevel\\\": 2,\\n  \\\"branch\\\": \\\"main\\\",\\n  \\\"head\\\": \\\"2aa5a8a077cddd8b3e5f97e700647cbd420eb2a6\\\",\\n  \\\"selectedFiles\\\": [\\n    {\\n      \\\"path\\\": \\\"src/index.ts\\\",\\n      \\\"score\\\": 0.25,\\n      \\\"reasons\\\": [\\n        \\\"matches requirement terms\\\",\\n        \\\"contains matching symbols\\\",\\n        \\\"participates in relevant dependencies\\\"\\n      ],\\n      \\\"symbols\\\": [\\n        \\\"DEFAULT_GREETING\\\",\\n        \\\"Greeter\\\",\\n        \\\"GreetingOptions\\\",\\n        \\\"base\\\",\\n        \\\"createGreeter\\\",\\n        \\\"greet\\\"\\n      ],\\n      \\\"isTest\\\": false,\\n      \\\"hash\\\": \\\"52e8777207da0e13b07ffe13c3e7d8e3af097007cdb5bff8967339ef7274ea7b\\\"\\n    },\\n    {\\n      \\\"path\\\": \\\"config/defaults.json\\\",\\n      \\\"score\\\": 0.08333333333333334,\\n      \\\"reasons\\\": [\\n        \\\"matches requirement terms\\\",\\n        \\\"contains matching symbols\\\"\\n      ],\\n      \\\"symbols\\\": [\\n        \\\"greeting\\\",\\n        \\\"limits\\\"\\n      ],\\n      \\\"isTest\\\": false,\\n      \\\"hash\\\": \\\"49c1925bd029445ed5cf1b8e727231da656b08a338a3b5daa7cd02b78e9eff85\\\"\\n    }\\n  ],\\n  \\\"selectedSymbols\\\": [\\n    \\\"DEFAULT_GREETING\\\",\\n    \\\"greet\\\",\\n    \\\"GreetingOptions\\\",\\n    \\\"greeting\\\"\\n  ],\\n  \\\"context\\\": \\\"PROJECT CONTEXT\\\\n\\\\nTASK\\\\nAdd a formatter for user names in the greeting flow\\\\n\\\\nREPOSITORY\\\\njson; json, markdown, python, typescript; framework unknown\\\\n\\\\nBRANCH CONTEXT\\\\nbranch: main\\\\nhead: 2aa5a8a077cddd8b3e5f97e700647cbd420eb2a6\\\\nbase branch: not detected\\\\nchanged files: 0\\\\nworking tree changes: 0\\\\ncommits since base: 1\\\\n\\\\nREQUIREMENT CLASSIFICATION\\\\nfeature\\\\n\\\\nFILE src/index.ts\\\\nRelevance: 0.250\\\\nReason: matches requirement terms; contains matching symbols; participates in relevant dependencies\\\\nSymbols: GreetingOptions, greet, DEFAULT_GREETING\\\\n\\\\nSOURCE src/index.ts:24-24\\\\nexport const DEFAULT_GREETING = \\\\\\\"Hello, world.\\\\\\\";\\\\n\\\\nSOURCE src/index.ts:14-17\\\\n  greet(options: GreetingOptions = {}): string {\\\\n    const base = `Hello, ${formatName(this.name)}`;\\\\n    return options.excited ? `${base}!` : `${base}.`;\\\\n  }\\\\n\\\\nSOURCE src/index.ts:3-5\\\\nexport interface GreetingOptions {\\\\n  excited?: boolean;\\\\n}\\\\n\\\\nSOURCE config/defaults.json:1-1\\\\n{\\\\n\\\\nFILE config/defaults.json\\\\nRelevance: 0.083\\\\nReason: matches requirement terms; contains matching symbols\\\\nSymbols: greeting\\\",\\n  \\\"estimatedTokens\\\": 270,\\n  \\\"budget\\\": 2000,\\n  \\\"utilization\\\": 0.135,\\n  \\\"originalEstimatedTokens\\\": 270,\\n  \\\"reductionPercentage\\\": 0,\\n  \\\"quality\\\": {\\n    \\\"coverage\\\": 1,\\n    \\\"relevance\\\": 0.16666666666666669,\\n    \\\"dependencyCompleteness\\\": 0.35714285714285715,\\n    \\\"testCoverage\\\": 0,\\n    \\\"tokenEfficiency\\\": 0\\n  },\\n  \\\"durationMs\\\": 597.1483750000001\\n}\",\n  \"estimatedTokens\": 270,\n  \"budget\": 2000,\n  \"utilization\": 0.135,\n  \"originalEstimatedTokens\": 270,\n  \"reductionPercentage\": 0,\n  \"quality\": {\n    \"coverage\": 1,\n    \"relevance\": 0.16666666666666669,\n    \"dependencyCompleteness\": 0.35714285714285715,\n    \"testCoverage\": 0,\n    \"tokenEfficiency\": 0\n  },\n  \"durationMs\": 597.1483750000001\n}"
+        }
+      ],
+      "structuredContent": {
+        "ok": true,
+        "result": {
+          "contextSessionId": "ctx_1527ebff4d8e4289bb066a5cb5f60fb8",
+          "requirement": "Add a formatter for user names in the greeting flow",
+          "classifications": [
+            "feature"
+          ],
+          "contextLevel": 2,
+          "branch": "main",
+          "head": "2aa5a8a077cddd8b3e5f97e700647cbd420eb2a6",
+          "selectedFiles": [
+            {
+              "path": "src/index.ts",
+              "score": 0.25,
+              "reasons": [
+                "matches requirement terms",
+                "contains matching symbols",
+                "participates in relevant dependencies"
+              ],
+              "symbols": [
+                "DEFAULT_GREETING",
+                "Greeter",
+                "GreetingOptions",
+                "base",
+                "createGreeter",
+                "greet"
+              ],
+              "isTest": false,
+              "hash": "52e8777207da0e13b07ffe13c3e7d8e3af097007cdb5bff8967339ef7274ea7b"
+            },
+            {
+              "path": "config/defaults.json",
+              "score": 0.08333333333333334,
+              "reasons": [
+                "matches requirement terms",
+                "contains matching symbols"
+              ],
+              "symbols": [
+                "greeting",
+                "limits"
+              ],
+              "isTest": false,
+              "hash": "49c1925bd029445ed5cf1b8e727231da656b08a338a3b5daa7cd02b78e9eff85"
+            }
+          ],
+          "selectedSymbols": [
+            "DEFAULT_GREETING",
+            "greet",
+            "GreetingOptions",
+            "greeting"
+          ],
+          "context": "{\n  \"contextSessionId\": \"ctx_1527ebff4d8e4289bb066a5cb5f60fb8\",\n  \"requirement\": \"Add a formatter for user names in the greeting flow\",\n  \"classifications\": [\n    \"feature\"\n  ],\n  \"contextLevel\": 2,\n  \"branch\": \"main\",\n  \"head\": \"2aa5a8a077cddd8b3e5f97e700647cbd420eb2a6\",\n  \"selectedFiles\": [\n    {\n      \"path\": \"src/index.ts\",\n      \"score\": 0.25,\n      \"reasons\": [\n        \"matches requirement terms\",\n        \"contains matching symbols\",\n        \"participates in relevant dependencies\"\n      ],\n      \"symbols\": [\n        \"DEFAULT_GREETING\",\n        \"Greeter\",\n        \"GreetingOptions\",\n        \"base\",\n        \"createGreeter\",\n        \"greet\"\n      ],\n      \"isTest\": false,\n      \"hash\": \"52e8777207da0e13b07ffe13c3e7d8e3af097007cdb5bff8967339ef7274ea7b\"\n    },\n    {\n      \"path\": \"config/defaults.json\",\n      \"score\": 0.08333333333333334,\n      \"reasons\": [\n        \"matches requirement terms\",\n        \"contains matching symbols\"\n      ],\n      \"symbols\": [\n        \"greeting\",\n        \"limits\"\n      ],\n      \"isTest\": false,\n      \"hash\": \"49c1925bd029445ed5cf1b8e727231da656b08a338a3b5daa7cd02b78e9eff85\"\n    }\n  ],\n  \"selectedSymbols\": [\n    \"DEFAULT_GREETING\",\n    \"greet\",\n    \"GreetingOptions\",\n    \"greeting\"\n  ],\n  \"context\": \"PROJECT CONTEXT\\n\\nTASK\\nAdd a formatter for user names in the greeting flow\\n\\nREPOSITORY\\njson; json, markdown, python, typescript; framework unknown\\n\\nBRANCH CONTEXT\\nbranch: main\\nhead: 2aa5a8a077cddd8b3e5f97e700647cbd420eb2a6\\nbase branch: not detected\\nchanged files: 0\\nworking tree changes: 0\\ncommits since base: 1\\n\\nREQUIREMENT CLASSIFICATION\\nfeature\\n\\nFILE src/index.ts\\nRelevance: 0.250\\nReason: matches requirement terms; contains matching symbols; participates in relevant dependencies\\nSymbols: GreetingOptions, greet, DEFAULT_GREETING\\n\\nSOURCE src/index.ts:24-24\\nexport const DEFAULT_GREETING = \\\"Hello, world.\\\";\\n\\nSOURCE src/index.ts:14-17\\n  greet(options: GreetingOptions = {}): string {\\n    const base = `Hello, ${formatName(this.name)}`;\\n    return options.excited ? `${base}!` : `${base}.`;\\n  }\\n\\nSOURCE src/index.ts:3-5\\nexport interface GreetingOptions {\\n  excited?: boolean;\\n}\\n\\nSOURCE config/defaults.json:1-1\\n{\\n\\nFILE config/defaults.json\\nRelevance: 0.083\\nReason: matches requirement terms; contains matching symbols\\nSymbols: greeting\",\n  \"estimatedTokens\": 270,\n  \"budget\": 2000,\n  \"utilization\": 0.135,\n  \"originalEstimatedTokens\": 270,\n  \"reductionPercentage\": 0,\n  \"quality\": {\n    \"coverage\": 1,\n    \"relevance\": 0.16666666666666669,\n    \"dependencyCompleteness\": 0.35714285714285715,\n    \"testCoverage\": 0,\n    \"tokenEfficiency\": 0\n  },\n  \"durationMs\": 597.1483750000001\n}",
+          "estimatedTokens": 270,
+          "budget": 2000,
+          "utilization": 0.135,
+          "originalEstimatedTokens": 270,
+          "reductionPercentage": 0,
+          "quality": {
+            "coverage": 1,
+            "relevance": 0.16666666666666669,
+            "dependencyCompleteness": 0.35714285714285715,
+            "testCoverage": 0,
+            "tokenEfficiency": 0
+          },
+          "durationMs": 597.1483750000001
+        }
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 8
+  }
+}

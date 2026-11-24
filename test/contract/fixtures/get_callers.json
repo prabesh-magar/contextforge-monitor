@@ -1,0 +1,32 @@
+{
+  "tool": "get_callers",
+  "args": {
+    "symbol": "formatName"
+  },
+  "capturedAt": "2026-11-18T07:42:28.845Z",
+  "durationMs": 199,
+  "ok": true,
+  "response": {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "[\n  {\n    \"sourcePath\": \"src/index.ts\",\n    \"target\": \"formatName\",\n    \"kind\": \"call\",\n    \"sourceSymbol\": \"Greeter.greet\"\n  }\n]"
+        }
+      ],
+      "structuredContent": {
+        "ok": true,
+        "result": [
+          {
+            "sourcePath": "src/index.ts",
+            "target": "formatName",
+            "kind": "call",
+            "sourceSymbol": "Greeter.greet"
+          }
+        ]
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 14
+  }
+}

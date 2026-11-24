@@ -1,0 +1,38 @@
+{
+  "tool": "get_references",
+  "args": {
+    "symbol": "Greeter"
+  },
+  "capturedAt": "2026-11-18T07:42:29.088Z",
+  "durationMs": 243,
+  "ok": true,
+  "response": {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "[\n  {\n    \"sourcePath\": \"src/index.ts\",\n    \"target\": \"Greeter\",\n    \"kind\": \"type\",\n    \"sourceSymbol\": \"createGreeter\"\n  },\n  {\n    \"sourcePath\": \"src/index.ts\",\n    \"target\": \"Greeter\",\n    \"kind\": \"class\",\n    \"sourceSymbol\": \"createGreeter\"\n  }\n]"
+        }
+      ],
+      "structuredContent": {
+        "ok": true,
+        "result": [
+          {
+            "sourcePath": "src/index.ts",
+            "target": "Greeter",
+            "kind": "type",
+            "sourceSymbol": "createGreeter"
+          },
+          {
+            "sourcePath": "src/index.ts",
+            "target": "Greeter",
+            "kind": "class",
+            "sourceSymbol": "createGreeter"
+          }
+        ]
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 15
+  }
+}

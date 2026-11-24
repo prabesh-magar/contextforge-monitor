@@ -1,0 +1,26 @@
+{
+  "tool": "get_diff_context",
+  "args": {
+    "kind": "branch",
+    "maxLines": 50
+  },
+  "capturedAt": "2026-11-18T07:42:29.964Z",
+  "durationMs": 249,
+  "ok": true,
+  "response": {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": ""
+        }
+      ],
+      "structuredContent": {
+        "ok": true,
+        "result": ""
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 18
+  }
+}

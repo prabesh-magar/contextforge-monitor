@@ -1,0 +1,44 @@
+{
+  "tool": "project_overview",
+  "args": {},
+  "capturedAt": "2026-11-18T07:42:27.011Z",
+  "durationMs": 421,
+  "ok": true,
+  "response": {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"projectType\": \"json\",\n  \"languages\": [\n    \"json\",\n    \"markdown\",\n    \"python\",\n    \"typescript\"\n  ],\n  \"frameworks\": [],\n  \"packageManager\": \"unknown\",\n  \"importantDirectories\": [\n    \"README.md\",\n    \"config\",\n    \"docs\",\n    \"package.json\",\n    \"src\"\n  ],\n  \"entryPoints\": [\n    \"src/index.ts\"\n  ],\n  \"architectureSummary\": \"Repository using json, markdown, python, typescript; 7 indexed files.\"\n}"
+        }
+      ],
+      "structuredContent": {
+        "ok": true,
+        "result": {
+          "projectType": "json",
+          "languages": [
+            "json",
+            "markdown",
+            "python",
+            "typescript"
+          ],
+          "frameworks": [],
+          "packageManager": "unknown",
+          "importantDirectories": [
+            "README.md",
+            "config",
+            "docs",
+            "package.json",
+            "src"
+          ],
+          "entryPoints": [
+            "src/index.ts"
+          ],
+          "architectureSummary": "Repository using json, markdown, python, typescript; 7 indexed files."
+        }
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 7
+  }
+}

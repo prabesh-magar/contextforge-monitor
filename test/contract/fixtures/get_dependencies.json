@@ -1,0 +1,56 @@
+{
+  "tool": "get_dependencies",
+  "args": {
+    "symbol": "formatName"
+  },
+  "capturedAt": "2026-11-18T07:42:28.646Z",
+  "durationMs": 213,
+  "ok": true,
+  "response": {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "[\n  {\n    \"sourcePath\": \"src/index.ts\",\n    \"target\": \"formatName\",\n    \"kind\": \"call\",\n    \"sourceSymbol\": \"Greeter.greet\"\n  },\n  {\n    \"sourcePath\": \"src/utils.ts\",\n    \"target\": \"c.toUpperCase\",\n    \"kind\": \"call\",\n    \"sourceSymbol\": \"formatName\"\n  },\n  {\n    \"sourcePath\": \"src/utils.ts\",\n    \"target\": \"value.trim\",\n    \"kind\": \"call\",\n    \"sourceSymbol\": \"formatName\"\n  },\n  {\n    \"sourcePath\": \"src/utils.ts\",\n    \"target\": \"value.trim().replace\",\n    \"kind\": \"call\",\n    \"sourceSymbol\": \"formatName\"\n  },\n  {\n    \"sourcePath\": \"src/utils.ts\",\n    \"target\": \"value.trim().replace(/\\\\s+/g, \\\" \\\").replace\",\n    \"kind\": \"call\",\n    \"sourceSymbol\": \"formatName\"\n  }\n]"
+        }
+      ],
+      "structuredContent": {
+        "ok": true,
+        "result": [
+          {
+            "sourcePath": "src/index.ts",
+            "target": "formatName",
+            "kind": "call",
+            "sourceSymbol": "Greeter.greet"
+          },
+          {
+            "sourcePath": "src/utils.ts",
+            "target": "c.toUpperCase",
+            "kind": "call",
+            "sourceSymbol": "formatName"
+          },
+          {
+            "sourcePath": "src/utils.ts",
+            "target": "value.trim",
+            "kind": "call",
+            "sourceSymbol": "formatName"
+          },
+          {
+            "sourcePath": "src/utils.ts",
+            "target": "value.trim().replace",
+            "kind": "call",
+            "sourceSymbol": "formatName"
+          },
+          {
+            "sourcePath": "src/utils.ts",
+            "target": "value.trim().replace(/\\s+/g, \" \").replace",
+            "kind": "call",
+            "sourceSymbol": "formatName"
+          }
+        ]
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 13
+  }
+}

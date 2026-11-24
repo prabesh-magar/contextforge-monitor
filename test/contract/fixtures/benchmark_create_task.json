@@ -1,0 +1,38 @@
+{
+  "tool": "benchmark_create_task",
+  "args": {
+    "id": "task_contract_fixture",
+    "name": "Contract fixture task",
+    "description": "Deterministic task used by the contract capture harness"
+  },
+  "capturedAt": "2026-11-18T07:42:31.403Z",
+  "durationMs": 1,
+  "ok": true,
+  "response": {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"id\": \"task_contract_fixture\",\n  \"name\": \"Contract fixture task\",\n  \"description\": \"Deterministic task used by the contract capture harness\",\n  \"tags\": [],\n  \"expectedFiles\": [],\n  \"expectedTests\": [],\n  \"status\": \"planned\",\n  \"repositoryPath\": \"<REPO>\",\n  \"createdAt\": \"2026-11-18T07:42:31.402Z\",\n  \"updatedAt\": \"2026-11-18T07:42:31.402Z\"\n}"
+        }
+      ],
+      "structuredContent": {
+        "ok": true,
+        "result": {
+          "id": "task_contract_fixture",
+          "name": "Contract fixture task",
+          "description": "Deterministic task used by the contract capture harness",
+          "tags": [],
+          "expectedFiles": [],
+          "expectedTests": [],
+          "status": "planned",
+          "repositoryPath": "<REPO>",
+          "createdAt": "2026-11-18T07:42:31.402Z",
+          "updatedAt": "2026-11-18T07:42:31.402Z"
+        }
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 24
+  }
+}

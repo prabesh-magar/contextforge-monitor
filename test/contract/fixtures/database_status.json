@@ -1,0 +1,40 @@
+{
+  "tool": "database_status",
+  "args": {},
+  "capturedAt": "2026-11-18T07:42:26.560Z",
+  "durationMs": 3,
+  "ok": true,
+  "response": {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"path\": \"<DB>\",\n  \"databaseBytes\": 192512,\n  \"walBytes\": 0,\n  \"totalBytes\": 192512,\n  \"pageSize\": 4096,\n  \"pageCount\": 47,\n  \"freePages\": 0,\n  \"databaseSize\": \"188.00 KiB\",\n  \"walSize\": \"0 B\",\n  \"totalSize\": \"188.00 KiB\",\n  \"sizeLimitBytes\": 5368709120,\n  \"sizeLimit\": \"5.00 GiB\",\n  \"sizeLimitGiB\": 5,\n  \"snapshotDirectory\": \"<PROJECT>/fixtures/dumps\",\n  \"snapshotDue\": false,\n  \"guidance\": \"Snapshots preserve a point-in-time copy; they do not delete or shrink the active database.\"\n}"
+        }
+      ],
+      "structuredContent": {
+        "ok": true,
+        "result": {
+          "path": "<DB>",
+          "databaseBytes": 192512,
+          "walBytes": 0,
+          "totalBytes": 192512,
+          "pageSize": 4096,
+          "pageCount": 47,
+          "freePages": 0,
+          "databaseSize": "188.00 KiB",
+          "walSize": "0 B",
+          "totalSize": "188.00 KiB",
+          "sizeLimitBytes": 5368709120,
+          "sizeLimit": "5.00 GiB",
+          "sizeLimitGiB": 5,
+          "snapshotDirectory": "<PROJECT>/fixtures/dumps",
+          "snapshotDue": false,
+          "guidance": "Snapshots preserve a point-in-time copy; they do not delete or shrink the active database."
+        }
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 3
+  }
+}

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+web-build/
+fixtures/contract-index.sqlite
+fixtures/contract-index.sqlite-*
+fixtures/sample-repo/.git/
+*.log
+.DS_Store
+fixtures/*
+docs/*

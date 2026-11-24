@@ -1,0 +1,30 @@
+{
+  "tool": "benchmark_compare",
+  "args": {
+    "baselineRunId": "run_contract_baseline",
+    "contextForgeRunId": "run_contract_contextforge"
+  },
+  "capturedAt": "2026-11-18T07:42:31.404Z",
+  "durationMs": 1,
+  "ok": false,
+  "response": {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Both benchmark runs must exist."
+        }
+      ],
+      "structuredContent": {
+        "ok": false,
+        "error": {
+          "code": "BENCHMARK_RUN_NOT_FOUND",
+          "message": "Both benchmark runs must exist."
+        }
+      },
+      "isError": true
+    },
+    "jsonrpc": "2.0",
+    "id": 25
+  }
+}

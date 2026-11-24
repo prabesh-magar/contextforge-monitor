@@ -1,0 +1,28 @@
+{
+  "tool": "list_repositories",
+  "args": {},
+  "capturedAt": "2026-11-18T07:42:26.573Z",
+  "durationMs": 1,
+  "ok": true,
+  "response": {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "[\n  {\n    \"name\": \"sample-repo\",\n    \"path\": \"<REPO>\"\n  }\n]"
+        }
+      ],
+      "structuredContent": {
+        "ok": true,
+        "result": [
+          {
+            "name": "sample-repo",
+            "path": "<REPO>"
+          }
+        ]
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 5
+  }
+}

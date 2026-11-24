@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ContextForge Monitor</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-mark">CF</span>
+        <div class="brand-copy">
+          <div>ContextForge <strong>Monitor</strong></div>
+          <small>LOCAL CONTROL PLANE</small>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Main navigation">
+        <div class="nav-group">Observe</div>
+        <button class="nav-item active" data-view="overview"><span class="nav-icon">◉</span>Overview</button>
+        <button class="nav-item" data-view="traffic"><span class="nav-icon">⌁</span>Live traffic</button>
+        <button class="nav-item" data-view="repositories"><span class="nav-icon">▦</span>Repositories</button>
+        <button class="nav-item" data-view="savings"><span class="nav-icon">◈</span>Savings</button>
+        <div class="nav-group">System</div>
+        <button class="nav-item" data-view="settings"><span class="nav-icon">⚙</span>Settings</button>
+      </nav>
+
+      <div class="sidebar-foot">
+        <div class="foot-row"><span class="foot-dot"></span> Collector <strong id="side-health">checking</strong></div>
+        <div class="foot-row muted">Runs locally. No account.</div>
+      </div>
+    </aside>
+
+    <div class="workspace">
+      <header class="topbar">
+        <div class="crumbs"><span>ContextForge</span><span class="crumb-sep">/</span><strong id="view-title">Overview</strong></div>
+        <div class="top-actions">
+          <span id="conn" class="status-pill off">Connecting</span>
+          <span id="clock" class="clock"></span>
+          <button id="resync" class="btn ghost" type="button">↻ Refresh</button>
+        </div>
+      </header>
+
+      <main class="content">
+        <!-- First-run / stale traffic guidance -->
+        <div id="setup-banner" class="setup-banner" role="status" hidden>
+          <span class="setup-icon">!</span>
+          <div class="setup-copy">
+            <strong id="setup-title">Waiting for first event</strong>
+            <p id="setup-message">Install the proxy, restart your MCP server, then trigger a tool call.</p>
+          </div>
+          <div class="setup-actions">
+            <button id="setup-primary" class="btn primary" type="button">Copy command</button>
+            <button id="setup-goto" class="btn ghost" type="button">Setup steps</button>
+            <button id="setup-dismiss" class="btn ghost" type="button">Dismiss</button>
+          </div>
+        </div>
+
+        <!-- OVERVIEW -->
+        <section class="view active" id="view-overview">
+          <div class="page-head">
+            <div>
+              <h1>Overview</h1>
+              <p>Real-time health of ContextForge calls across your local clients.</p>
+            </div>
+            <div class="range-tabs" id="range-tabs" role="group" aria-label="Time range">
+              <button data-range="24h" class="active" type="button">24h</button>
+              <button data-range="7d" type="button">7d</button>
+              <button data-range="30d" type="button">30d</button>
+              <button data-range="all" type="button">All</button>
+            </div>
+          </div>
+
+          <section class="cards" id="cards" aria-label="Key metrics">
+            <article class="card accent-orange" id="card-requests" tabindex="0"
+              data-tip="Requests — total ContextForge tool calls recorded since monitoring began (all time). This is captured traffic, not an estimate.">
+              <div class="card-top"><span class="card-label">Requests</span><span class="card-tag">all time</span></div>
+              <div class="card-value" id="m-events">0</div>
+              <div class="card-foot"><span id="spark-events" class="spark"></span><span class="muted">tool calls</span></div>
+            </article>
+            <article class="card accent-red" id="card-errors" tabindex="0"
+              data-tip="Errors — calls where the tool returned a failure (is_error=1). Open Live traffic and check 'errors only' for the newest failures.">
+              <div class="card-top"><span class="card-label">Errors</span><span class="card-tag">all time</span></div>
+              <div class="card-value" id="m-errors">0</div>
+              <div class="card-foot"><span id="spark-errors" class="spark"></span><span class="muted">failed calls</span></div>
+            </article>
+            <article class="card accent-blue" id="card-latency" tabindex="0"
+              data-tip="p95 latency — 95% of calls finished at or below this time; only 5% were slower. It measures the tool call itself. Overhead p95 is the extra time the local monitor added, shown separately below.">
+              <div class="card-top"><span class="card-label">p95 latency</span><span class="card-tag">response</span></div>
+              <div class="card-value" id="m-latency">—</div>
+              <div class="card-foot"><span class="muted" id="m-overhead-label">overhead p95</span><strong id="m-overhead">—</strong></div>
+            </article>
+            <article class="card accent-green" id="card-savings" tabindex="0"
+              data-tip="Benchmark savings — a historical baseline from recorded benchmark_runs, NOT savings measured from live proxy calls. The CLI's contextforge savings --all-repositories --json totals remain authoritative.">
+              <div class="card-top"><span class="card-label">Benchmark savings</span><span class="card-tag">historical</span></div>
+              <div class="card-value" id="m-saved">$0.00</div>
+              <div class="card-foot"><span class="muted" id="m-saved-detail">0 tok · $2/M baseline</span></div>
+            </article>
+            <article class="card accent-purple" id="card-tools" tabindex="0"
+              data-tip="Active tools — number of distinct tool names seen in captured calls, across the number of local clients shown below. One client can use many tools.">
+              <div class="card-top"><span class="card-label">Active tools</span><span class="card-tag">unique</span></div>
+              <div class="card-value" id="m-tools">0</div>
+              <div class="card-foot"><span class="muted">across <strong id="m-clients">0</strong> clients</span></div>
+            </article>
+            <article class="card accent-slate" id="card-index" tabindex="0"
+              data-tip="Index health — status of the local index.sqlite database and the number of repositories whose latest branch was readable. It does not measure whether tool calls are arriving.">
+              <div class="card-top"><span class="card-label">Index health</span><span class="card-tag">local DB</span></div>
+              <div class="card-value small" id="m-index">—</div>
+              <div class="card-foot"><span class="muted" id="m-repos">0 repositories</span></div>
+            </article>
+          </section>
+
+          <div class="grid two-thirds">
+            <article class="panel chart-panel">
+              <div class="panel-head" tabindex="0"
+                data-tip="Traffic over time — captured tool calls per hour (or per day for 7d/30d/All). Empty hours are drawn as zero, so a flat line means no calls arrived. The red line is failed calls.">
+                <div><h2>Traffic over time</h2><p id="chart-subtitle">Tool calls per hour</p></div>
+                <div class="legend"><span><i class="swatch orange"></i>Calls</span><span><i class="swatch red"></i>Errors</span></div>
+              </div>
+              <div id="chart" class="chart"><div class="empty-state">Waiting for events…</div></div>
+            </article>
+            <article class="panel">
+              <div class="panel-head" tabindex="0"
+                data-tip="Calls by tool — the top 10 tools by number of captured calls, most frequent first. Click any bar to open Live traffic filtered to that tool.">
+                <div><h2>Calls by tool</h2><p>Where your context goes</p></div>
+              </div>
+              <div id="by-tool" class="bar-list"><div class="empty-state">No events yet</div></div>
+            </article>
+          </div>
+
+          <div class="grid halves">
+            <article class="panel">
+              <div class="panel-head" tabindex="0"
+                data-tip="Client activity — the top 10 local clients by captured call count (Cursor, Claude Code, Claude Desktop). Click any bar to filter Live traffic to that client.">
+                <div><h2>Client activity</h2><p>Calls per connected client</p></div>
+              </div>
+              <div id="by-client" class="bar-list"><div class="empty-state">No events yet</div></div>
+            </article>
+            <article class="panel">
+              <div class="panel-head" tabindex="0"
+                data-tip="Index summary — totals from the latest indexed branch of each repository: files, symbols, dirty files and parse success / fallback / failed. This is index freshness, not live traffic.">
+                <div><h2>Index summary</h2><p>Latest branch per repository</p></div>
+              </div>
+              <div id="index-summary" class="summary-list"><div class="empty-state">Loading…</div></div>
+            </article>
+          </div>
+        </section>
+
+        <!-- LIVE TRAFFIC -->
+        <section class="view" id="view-traffic">
+          <div class="page-head">
+            <div><h1>Live traffic</h1><p>Every tool call, metadata only. Click a row to inspect the redacted arguments.</p></div>
+          </div>
+          <article class="panel table-panel">
+            <div class="toolbar">
+              <label>Search <input id="f-search" type="search" placeholder="tool, repo, argument…"></label>
+              <label>Client <select id="f-client"><option value="">all</option></select></label>
+              <label>Tool <select id="f-tool"><option value="">all</option></select></label>
+              <label>Repository <select id="f-repo"><option value="">all</option></select></label>
+              <label class="check"><input type="checkbox" id="f-errors"> errors only</label>
+              <button id="pause" class="btn ghost" type="button">❚❚ Pause</button>
+              <span class="counter" id="feed-count">0 shown</span>
+            </div>
+            <div class="table-scroll">
+              <table>
+                <thead><tr><th>Time</th><th>Client</th><th>Tool</th><th>Repository</th><th>Arguments (redacted)</th><th>Latency</th><th>Overhead</th><th>Tokens</th><th>Status</th></tr></thead>
+                <tbody id="feed"></tbody>
+              </table>
+            </div>
+          </article>
+        </section>
+
+        <!-- REPOSITORIES -->
+        <section class="view" id="view-repositories">
+          <div class="page-head">
+            <div><h1>Repositories</h1><p>Index freshness and parse quality for the latest indexed branch.</p></div>
+          </div>
+          <article class="panel table-panel">
+            <div id="repos" class="repo-grid"><div class="empty-state">Loading…</div></div>
+          </article>
+        </section>
+
+        <!-- SAVINGS -->
+        <section class="view" id="view-savings">
+          <div class="page-head">
+            <div><h1>Savings</h1><p>Historical baseline from recorded benchmark runs — not savings measured from live proxy calls.</p></div>
+          </div>
+          <div class="grid thirds">
+            <article class="card accent-green"><div class="card-top"><span class="card-label">Estimated benchmark savings</span></div><div class="card-value" id="s-saved">$0.00</div><div class="card-foot"><span class="muted" id="s-rate">$2 / million tokens</span></div></article>
+            <article class="card accent-blue"><div class="card-top"><span class="card-label">Tokens before → after</span></div><div class="card-value small" id="s-tokens">0 → 0</div><div class="card-foot"><span class="muted"><span id="s-samples">0</span> samples</span></div></article>
+            <article class="card accent-orange"><div class="card-top"><span class="card-label">Reduction</span></div><div class="card-value" id="s-reduction">0%</div><div class="card-foot"><span class="muted"><strong id="s-delta">0</strong> tokens avoided</span></div></article>
+          </div>
+          <article class="panel">
+            <div class="panel-head"><div><h2>Token comparison</h2><p>Baseline vs ContextForge-selected context</p></div></div>
+            <div class="compare-bars">
+              <div class="compare-row"><span class="compare-label">Original</span><div class="compare-track"><span id="s-bar-before" class="compare-fill before"></span></div><strong id="s-before">0</strong></div>
+              <div class="compare-row"><span class="compare-label">ContextForge</span><div class="compare-track"><span id="s-bar-after" class="compare-fill after"></span></div><strong id="s-after">0</strong></div>
+            </div>
+            <p class="note" id="s-basis">Historical baseline only: these numbers come from recorded benchmark runs, not from traffic captured by the live proxy. CLI totals from <code>contextforge savings --all-repositories --json</code> remain authoritative. Near-duplicate runs within 250 ms are collapsed.</p>
+          </article>
+        </section>
+
+        <!-- SETTINGS -->
+        <section class="view" id="view-settings">
+          <div class="page-head">
+            <div><h1>Settings</h1><p>Local paths, privacy defaults and the commands behind this dashboard.</p></div>
+          </div>
+          <article class="panel setup-panel" id="setup-panel">
+            <div class="panel-head">
+              <div><h2>First-run setup</h2><p>Three steps to start capturing local ContextForge calls</p></div>
+              <span id="setup-status" class="status-pill off">Waiting</span>
+            </div>
+            <div class="setup-next">
+              <div class="setup-next-label">Next step</div>
+              <div id="setup-next">Checking your clients…</div>
+              <div id="setup-next-command" class="command" hidden><code></code><button data-copy="" type="button">Copy</button></div>
+            </div>
+            <div class="steps">
+              <div class="step" id="step-install">
+                <span class="step-num">1</span>
+                <div class="step-body">
+                  <strong>Install the proxy</strong>
+                  <p>Wraps the ContextForge MCP entry and creates a byte-exact backup.</p>
+                  <div class="command"><code>./cf-monitor.sh doctor --fix</code><button data-copy="./cf-monitor.sh doctor --fix" type="button">Copy</button></div>
+                </div>
+              </div>
+              <div class="step" id="step-restart">
+                <span class="step-num">2</span>
+                <div class="step-body">
+                  <strong>Restart the MCP server</strong>
+                  <p>Reload ContextForge in your client (Cursor, Claude Code or Claude Desktop). <code>./cf-monitor.sh status</code> verifies the wrap.</p>
+                </div>
+              </div>
+              <div class="step" id="step-event">
+                <span class="step-num">3</span>
+                <div class="step-body">
+                  <strong>Trigger a tool call</strong>
+                  <p>Ask your agent to read a file. The first event appears in Live traffic within seconds.</p>
+                </div>
+              </div>
+            </div>
+            <div id="setup-clients" class="client-list"></div>
+            <div class="setup-live">Last event: <strong id="setup-last-event">never</strong> · <span id="setup-age">—</span></div>
+          </article>
+          <div class="grid halves">
+            <article class="panel">
+              <div class="panel-head"><div><h2>Collector</h2><p>Read-only view over your local data</p></div></div>
+              <dl class="meta-list">
+                <dt>Version</dt><dd id="meta-version">—</dd>
+                <dt>Events DB</dt><dd id="meta-events-db">—</dd>
+                <dt>Index DB</dt><dd id="meta-index-db">—</dd>
+                <dt>Last event</dt><dd id="meta-last-event">—</dd>
+                <dt>Savings basis</dt><dd id="meta-savings-basis">historical benchmark runs</dd>
+                <dt>Last check</dt><dd id="meta-generated">—</dd>
+              </dl>
+            </article>
+            <article class="panel">
+              <div class="panel-head"><div><h2>Privacy</h2><p>Metadata by default</p></div></div>
+              <p class="privacy" id="meta-privacy">Loading…</p>
+              <p class="note">Full payload capture is opt-in with <code>CF_MONITOR_FULL_CAPTURE=1</code>. The collector never writes to the event store or touches your agent's stdio.</p>
+            </article>
+          </div>
+          <article class="panel">
+            <div class="panel-head"><div><h2>Commands</h2><p>Run from the project directory</p></div></div>
+            <div class="command-list">
+              <div class="command"><code>./cf-monitor.sh start cursor</code><button data-copy="./cf-monitor.sh start cursor" type="button">Copy</button></div>
+              <div class="command"><code>./cf-monitor.sh install cursor</code><button data-copy="./cf-monitor.sh install cursor" type="button">Copy</button></div>
+              <div class="command"><code>./cf-monitor.sh uninstall cursor</code><button data-copy="./cf-monitor.sh uninstall cursor" type="button">Copy</button></div>
+              <div class="command"><code>./cf-monitor.sh status</code><button data-copy="./cf-monitor.sh status" type="button">Copy</button></div>
+            </div>
+            <p class="note">After installing, restart the MCP server in your client. Revert with <code>uninstall</code> — the original config is restored byte-for-byte.</p>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <div id="tooltip" class="tooltip" role="tooltip" aria-hidden="true"></div>
+  <div id="capture-toast" class="capture-toast" role="status" hidden></div>
+
+  <dialog id="event-modal">
+    <div class="modal-head"><h2 id="event-modal-title">Event</h2><button type="button" id="event-modal-close" aria-label="Close">✕</button></div>
+    <div id="event-modal-body" class="modal-body"></div>
+  </dialog>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

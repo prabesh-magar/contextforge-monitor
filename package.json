@@ -1,0 +1,28 @@
+{
+  "name": "contextforge-next",
+  "version": "0.0.1-planning",
+  "private": true,
+  "type": "module",
+  "description": "Drop-in ContextForge rewrite with a built-in live monitor",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && tsc -p tsconfig.web.json && cp web/index.html web/styles.css web-build/",
+    "build:watch": "tsc -p tsconfig.json --watch",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.web.json --noEmit",
+    "clean": "rm -rf dist",
+    "fixture:init": "npm run build && node dist/test/contract/init-fixture.js",
+    "contract:capture": "npm run build && node dist/test/contract/capture.js",
+    "contract:check": "npm run build && node dist/test/contract/check.js",
+    "test": "npm run build && node --test dist/test/relay.test.js dist/test/installer.test.js dist/test/collector.test.js dist/test/relay-real.test.js dist/test/redact-tokens.test.js",
+    "proxy:test": "npm run build && node dist/test/relay.test.js",
+    "installer:test": "npm run build && node dist/test/installer.test.js",
+    "collector:test": "npm run build && node dist/test/collector.test.js",
+    "monitor:serve": "npm run build && node dist/bin/cf-monitor.js serve"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "typescript": "^5.9.3"
+  }
+}

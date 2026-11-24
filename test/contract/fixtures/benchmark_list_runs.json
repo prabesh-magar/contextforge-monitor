@@ -1,0 +1,118 @@
+{
+  "tool": "benchmark_list_runs",
+  "args": {},
+  "capturedAt": "2026-11-18T07:42:31.401Z",
+  "durationMs": 1,
+  "ok": true,
+  "response": {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "[\n  {\n    \"id\": \"run_ctx_bf7d900815e14eafa680023eba632c9a\",\n    \"taskId\": \"task_ctx_bf7d900815e14eafa680023eba632c9a\",\n    \"mode\": \"CONTEXTFORGE\",\n    \"contextSessionId\": \"ctx_bf7d900815e14eafa680023eba632c9a\",\n    \"benchmarkVersion\": \"contextforge-bench-v1\",\n    \"contextForgeVersion\": \"0.1.0\",\n    \"agentRunner\": \"contextforge\",\n    \"model\": \"unknown\",\n    \"provider\": \"cursor\",\n    \"startedAt\": \"2026-11-18T07:42:27.640Z\",\n    \"completedAt\": \"2026-11-18T07:42:27.640Z\",\n    \"durationMs\": 624.7849170000001,\n    \"context\": {\n      \"originalEstimatedTokens\": 270,\n      \"contextForgeEstimatedTokens\": 270,\n      \"contextReductionTokens\": 0,\n      \"contextReductionPercentage\": 0,\n      \"compressionRatio\": 1,\n      \"contextBudget\": 2000,\n      \"contextUtilization\": 0.135,\n      \"selectedFileCount\": 2,\n      \"selectedSymbolCount\": 4,\n      \"selectedFiles\": [\n        \"src/index.ts\",\n        \"config/defaults.json\"\n      ],\n      \"selectedSymbols\": [\n        \"DEFAULT_GREETING\",\n        \"greet\",\n        \"GreetingOptions\",\n        \"greeting\"\n      ],\n      \"retrievalCallCount\": 1,\n      \"contextExpansionCount\": 0\n    },\n    \"llm\": {\n      \"inputTokens\": 270,\n      \"estimatedInputTokens\": 270,\n      \"outputTokens\": 0,\n      \"totalTokens\": 270,\n      \"model\": \"unknown\",\n      \"provider\": \"cursor\",\n      \"usageSource\": \"estimated\"\n    },\n    \"benchmarkStatus\": \"DATA_INCOMPLETE\"\n  },\n  {\n    \"id\": \"run_ctx_1527ebff4d8e4289bb066a5cb5f60fb8\",\n    \"taskId\": \"task_ctx_1527ebff4d8e4289bb066a5cb5f60fb8\",\n    \"mode\": \"CONTEXTFORGE\",\n    \"contextSessionId\": \"ctx_1527ebff4d8e4289bb066a5cb5f60fb8\",\n    \"benchmarkVersion\": \"contextforge-bench-v1\",\n    \"contextForgeVersion\": \"0.1.0\",\n    \"agentRunner\": \"contextforge\",\n    \"model\": \"unknown\",\n    \"provider\": \"cursor\",\n    \"startedAt\": \"2026-11-18T07:42:27.611Z\",\n    \"completedAt\": \"2026-11-18T07:42:27.611Z\",\n    \"durationMs\": 597.1483750000001,\n    \"context\": {\n      \"originalEstimatedTokens\": 270,\n      \"contextForgeEstimatedTokens\": 270,\n      \"contextReductionTokens\": 0,\n      \"contextReductionPercentage\": 0,\n      \"compressionRatio\": 1,\n      \"contextBudget\": 2000,\n      \"contextUtilization\": 0.135,\n      \"selectedFileCount\": 2,\n      \"selectedSymbolCount\": 4,\n      \"selectedFiles\": [\n        \"src/index.ts\",\n        \"config/defaults.json\"\n      ],\n      \"selectedSymbols\": [\n        \"DEFAULT_GREETING\",\n        \"greet\",\n        \"GreetingOptions\",\n        \"greeting\"\n      ],\n      \"retrievalCallCount\": 1,\n      \"contextExpansionCount\": 0\n    },\n    \"llm\": {\n      \"inputTokens\": 270,\n      \"estimatedInputTokens\": 270,\n      \"outputTokens\": 0,\n      \"totalTokens\": 270,\n      \"model\": \"unknown\",\n      \"provider\": \"cursor\",\n      \"usageSource\": \"estimated\"\n    },\n    \"benchmarkStatus\": \"DATA_INCOMPLETE\"\n  }\n]"
+        }
+      ],
+      "structuredContent": {
+        "ok": true,
+        "result": [
+          {
+            "id": "run_ctx_bf7d900815e14eafa680023eba632c9a",
+            "taskId": "task_ctx_bf7d900815e14eafa680023eba632c9a",
+            "mode": "CONTEXTFORGE",
+            "contextSessionId": "ctx_bf7d900815e14eafa680023eba632c9a",
+            "benchmarkVersion": "contextforge-bench-v1",
+            "contextForgeVersion": "0.1.0",
+            "agentRunner": "contextforge",
+            "model": "unknown",
+            "provider": "cursor",
+            "startedAt": "2026-11-18T07:42:27.640Z",
+            "completedAt": "2026-11-18T07:42:27.640Z",
+            "durationMs": 624.7849170000001,
+            "context": {
+              "originalEstimatedTokens": 270,
+              "contextForgeEstimatedTokens": 270,
+              "contextReductionTokens": 0,
+              "contextReductionPercentage": 0,
+              "compressionRatio": 1,
+              "contextBudget": 2000,
+              "contextUtilization": 0.135,
+              "selectedFileCount": 2,
+              "selectedSymbolCount": 4,
+              "selectedFiles": [
+                "src/index.ts",
+                "config/defaults.json"
+              ],
+              "selectedSymbols": [
+                "DEFAULT_GREETING",
+                "greet",
+                "GreetingOptions",
+                "greeting"
+              ],
+              "retrievalCallCount": 1,
+              "contextExpansionCount": 0
+            },
+            "llm": {
+              "inputTokens": 270,
+              "estimatedInputTokens": 270,
+              "outputTokens": 0,
+              "totalTokens": 270,
+              "model": "unknown",
+              "provider": "cursor",
+              "usageSource": "estimated"
+            },
+            "benchmarkStatus": "DATA_INCOMPLETE"
+          },
+          {
+            "id": "run_ctx_1527ebff4d8e4289bb066a5cb5f60fb8",
+            "taskId": "task_ctx_1527ebff4d8e4289bb066a5cb5f60fb8",
+            "mode": "CONTEXTFORGE",
+            "contextSessionId": "ctx_1527ebff4d8e4289bb066a5cb5f60fb8",
+            "benchmarkVersion": "contextforge-bench-v1",
+            "contextForgeVersion": "0.1.0",
+            "agentRunner": "contextforge",
+            "model": "unknown",
+            "provider": "cursor",
+            "startedAt": "2026-11-18T07:42:27.611Z",
+            "completedAt": "2026-11-18T07:42:27.611Z",
+            "durationMs": 597.1483750000001,
+            "context": {
+              "originalEstimatedTokens": 270,
+              "contextForgeEstimatedTokens": 270,
+              "contextReductionTokens": 0,
+              "contextReductionPercentage": 0,
+              "compressionRatio": 1,
+              "contextBudget": 2000,
+              "contextUtilization": 0.135,
+              "selectedFileCount": 2,
+              "selectedSymbolCount": 4,
+              "selectedFiles": [
+                "src/index.ts",
+                "config/defaults.json"
+              ],
+              "selectedSymbols": [
+                "DEFAULT_GREETING",
+                "greet",
+                "GreetingOptions",
+                "greeting"
+              ],
+              "retrievalCallCount": 1,
+              "contextExpansionCount": 0
+            },
+            "llm": {
+              "inputTokens": 270,
+              "estimatedInputTokens": 270,
+              "outputTokens": 0,
+              "totalTokens": 270,
+              "model": "unknown",
+              "provider": "cursor",
+              "usageSource": "estimated"
+            },
+            "benchmarkStatus": "DATA_INCOMPLETE"
+          }
+        ]
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 23
+  }
+}

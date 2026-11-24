@@ -1,0 +1,103 @@
+{
+  "tool": "get_knowledge_graph",
+  "args": {
+    "focus": "Greeter",
+    "limit": 20
+  },
+  "capturedAt": "2026-11-18T07:42:30.573Z",
+  "durationMs": 206,
+  "ok": true,
+  "response": {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"repository\": \"<REPO>\",\n  \"focus\": \"Greeter\",\n  \"nodes\": [\n    {\n      \"id\": \"file:src/index.ts\",\n      \"type\": \"file\",\n      \"label\": \"index.ts\",\n      \"path\": \"src/index.ts\"\n    },\n    {\n      \"id\": \"symbol:src/index.ts#createGreeter\",\n      \"type\": \"symbol\",\n      \"label\": \"createGreeter\",\n      \"path\": \"src/index.ts\"\n    },\n    {\n      \"id\": \"symbol:Greeter\",\n      \"type\": \"symbol\",\n      \"label\": \"Greeter\"\n    },\n    {\n      \"id\": \"symbol:src/index.ts#Greeter.greet\",\n      \"type\": \"symbol\",\n      \"label\": \"Greeter.greet\",\n      \"path\": \"src/index.ts\"\n    },\n    {\n      \"id\": \"symbol:GreetingOptions\",\n      \"type\": \"symbol\",\n      \"label\": \"GreetingOptions\"\n    },\n    {\n      \"id\": \"symbol:formatName\",\n      \"type\": \"symbol\",\n      \"label\": \"formatName\"\n    }\n  ],\n  \"edges\": [\n    {\n      \"source\": \"file:src/index.ts\",\n      \"target\": \"symbol:src/index.ts#createGreeter\",\n      \"type\": \"defines\"\n    },\n    {\n      \"source\": \"symbol:src/index.ts#createGreeter\",\n      \"target\": \"symbol:Greeter\",\n      \"type\": \"class\"\n    },\n    {\n      \"source\": \"symbol:src/index.ts#createGreeter\",\n      \"target\": \"symbol:Greeter\",\n      \"type\": \"type\"\n    },\n    {\n      \"source\": \"file:src/index.ts\",\n      \"target\": \"symbol:src/index.ts#Greeter.greet\",\n      \"type\": \"defines\"\n    },\n    {\n      \"source\": \"symbol:src/index.ts#Greeter.greet\",\n      \"target\": \"symbol:GreetingOptions\",\n      \"type\": \"type\"\n    },\n    {\n      \"source\": \"symbol:src/index.ts#Greeter.greet\",\n      \"target\": \"symbol:formatName\",\n      \"type\": \"call\"\n    }\n  ],\n  \"counts\": {\n    \"nodes\": 6,\n    \"edges\": 6,\n    \"matchedDependencies\": 4,\n    \"truncated\": false\n  },\n  \"note\": \"Graph nodes are a view over the local index; they do not duplicate or modify repository files.\"\n}"
+        }
+      ],
+      "structuredContent": {
+        "ok": true,
+        "result": {
+          "repository": "<REPO>",
+          "focus": "Greeter",
+          "nodes": [
+            {
+              "id": "file:src/index.ts",
+              "type": "file",
+              "label": "index.ts",
+              "path": "src/index.ts"
+            },
+            {
+              "id": "symbol:src/index.ts#createGreeter",
+              "type": "symbol",
+              "label": "createGreeter",
+              "path": "src/index.ts"
+            },
+            {
+              "id": "symbol:Greeter",
+              "type": "symbol",
+              "label": "Greeter"
+            },
+            {
+              "id": "symbol:src/index.ts#Greeter.greet",
+              "type": "symbol",
+              "label": "Greeter.greet",
+              "path": "src/index.ts"
+            },
+            {
+              "id": "symbol:GreetingOptions",
+              "type": "symbol",
+              "label": "GreetingOptions"
+            },
+            {
+              "id": "symbol:formatName",
+              "type": "symbol",
+              "label": "formatName"
+            }
+          ],
+          "edges": [
+            {
+              "source": "file:src/index.ts",
+              "target": "symbol:src/index.ts#createGreeter",
+              "type": "defines"
+            },
+            {
+              "source": "symbol:src/index.ts#createGreeter",
+              "target": "symbol:Greeter",
+              "type": "class"
+            },
+            {
+              "source": "symbol:src/index.ts#createGreeter",
+              "target": "symbol:Greeter",
+              "type": "type"
+            },
+            {
+              "source": "file:src/index.ts",
+              "target": "symbol:src/index.ts#Greeter.greet",
+              "type": "defines"
+            },
+            {
+              "source": "symbol:src/index.ts#Greeter.greet",
+              "target": "symbol:GreetingOptions",
+              "type": "type"
+            },
+            {
+              "source": "symbol:src/index.ts#Greeter.greet",
+              "target": "symbol:formatName",
+              "type": "call"
+            }
+          ],
+          "counts": {
+            "nodes": 6,
+            "edges": 6,
+            "matchedDependencies": 4,
+            "truncated": false
+          },
+          "note": "Graph nodes are a view over the local index; they do not duplicate or modify repository files."
+        }
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 20
+  }
+}

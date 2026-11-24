@@ -1,0 +1,40 @@
+{
+  "tool": "benchmark_compare",
+  "args": {
+    "baselineRunId": "run_contract_baseline",
+    "contextForgeRunId": "run_contract_contextforge"
+  },
+  "capturedAt": "2026-11-18T07:42:31.410Z",
+  "durationMs": 1,
+  "ok": true,
+  "response": {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"baselineInputTokens\": 0,\n  \"contextForgeInputTokens\": 0,\n  \"inputTokenReduction\": 0,\n  \"inputTokenReductionPercentage\": 0,\n  \"baselineOutputTokens\": 0,\n  \"contextForgeOutputTokens\": 0,\n  \"baselineTotalTokens\": 0,\n  \"contextForgeTotalTokens\": 0,\n  \"baselineCost\": 0,\n  \"contextForgeCost\": 0,\n  \"costReduction\": 0,\n  \"costReductionPercentage\": 0,\n  \"status\": \"DATA_INCOMPLETE\"\n}"
+        }
+      ],
+      "structuredContent": {
+        "ok": true,
+        "result": {
+          "baselineInputTokens": 0,
+          "contextForgeInputTokens": 0,
+          "inputTokenReduction": 0,
+          "inputTokenReductionPercentage": 0,
+          "baselineOutputTokens": 0,
+          "contextForgeOutputTokens": 0,
+          "baselineTotalTokens": 0,
+          "contextForgeTotalTokens": 0,
+          "baselineCost": 0,
+          "contextForgeCost": 0,
+          "costReduction": 0,
+          "costReductionPercentage": 0,
+          "status": "DATA_INCOMPLETE"
+        }
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 28
+  }
+}

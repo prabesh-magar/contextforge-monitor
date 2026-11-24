@@ -1,0 +1,131 @@
+{
+  "tool": "get_architecture",
+  "args": {},
+  "capturedAt": "2026-11-18T07:42:30.367Z",
+  "durationMs": 403,
+  "ok": true,
+  "response": {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"overview\": {\n    \"projectType\": \"json\",\n    \"languages\": [\n      \"json\",\n      \"markdown\",\n      \"python\",\n      \"typescript\"\n    ],\n    \"frameworks\": [],\n    \"packageManager\": \"unknown\",\n    \"importantDirectories\": [\n      \"README.md\",\n      \"config\",\n      \"docs\",\n      \"package.json\",\n      \"src\"\n    ],\n    \"entryPoints\": [\n      \"src/index.ts\"\n    ],\n    \"architectureSummary\": \"Repository using json, markdown, python, typescript; 7 indexed files.\"\n  },\n  \"dependencies\": [\n    {\n      \"sourcePath\": \"src/auth.py\",\n      \"target\": \"AuthError\",\n      \"kind\": \"call\",\n      \"sourceSymbol\": \"parse_token\"\n    },\n    {\n      \"sourcePath\": \"src/auth.py\",\n      \"target\": \"header.startswith\",\n      \"kind\": \"call\",\n      \"sourceSymbol\": \"parse_token\"\n    },\n    {\n      \"sourcePath\": \"src/auth.py\",\n      \"target\": \"len\",\n      \"kind\": \"call\",\n      \"sourceSymbol\": \"parse_token\"\n    },\n    {\n      \"sourcePath\": \"src/auth.py\",\n      \"target\": \"strip\",\n      \"kind\": \"call\",\n      \"sourceSymbol\": \"parse_token\"\n    },\n    {\n      \"sourcePath\": \"src/index.ts\",\n      \"target\": \"./utils.js\",\n      \"kind\": \"import\"\n    },\n    {\n      \"sourcePath\": \"src/index.ts\",\n      \"target\": \"Greeter\",\n      \"kind\": \"class\",\n      \"sourceSymbol\": \"createGreeter\"\n    },\n    {\n      \"sourcePath\": \"src/index.ts\",\n      \"target\": \"Greeter\",\n      \"kind\": \"type\",\n      \"sourceSymbol\": \"createGreeter\"\n    },\n    {\n      \"sourcePath\": \"src/index.ts\",\n      \"target\": \"GreetingOptions\",\n      \"kind\": \"type\",\n      \"sourceSymbol\": \"Greeter.greet\"\n    },\n    {\n      \"sourcePath\": \"src/index.ts\",\n      \"target\": \"formatName\",\n      \"kind\": \"call\",\n      \"sourceSymbol\": \"Greeter.greet\"\n    },\n    {\n      \"sourcePath\": \"src/utils.ts\",\n      \"target\": \"c.toUpperCase\",\n      \"kind\": \"call\",\n      \"sourceSymbol\": \"formatName\"\n    },\n    {\n      \"sourcePath\": \"src/utils.ts\",\n      \"target\": \"value.slice\",\n      \"kind\": \"call\",\n      \"sourceSymbol\": \"truncate\"\n    },\n    {\n      \"sourcePath\": \"src/utils.ts\",\n      \"target\": \"value.trim\",\n      \"kind\": \"call\",\n      \"sourceSymbol\": \"formatName\"\n    },\n    {\n      \"sourcePath\": \"src/utils.ts\",\n      \"target\": \"value.trim().replace\",\n      \"kind\": \"call\",\n      \"sourceSymbol\": \"formatName\"\n    },\n    {\n      \"sourcePath\": \"src/utils.ts\",\n      \"target\": \"value.trim().replace(/\\\\s+/g, \\\" \\\").replace\",\n      \"kind\": \"call\",\n      \"sourceSymbol\": \"formatName\"\n    }\n  ]\n}"
+        }
+      ],
+      "structuredContent": {
+        "ok": true,
+        "result": {
+          "overview": {
+            "projectType": "json",
+            "languages": [
+              "json",
+              "markdown",
+              "python",
+              "typescript"
+            ],
+            "frameworks": [],
+            "packageManager": "unknown",
+            "importantDirectories": [
+              "README.md",
+              "config",
+              "docs",
+              "package.json",
+              "src"
+            ],
+            "entryPoints": [
+              "src/index.ts"
+            ],
+            "architectureSummary": "Repository using json, markdown, python, typescript; 7 indexed files."
+          },
+          "dependencies": [
+            {
+              "sourcePath": "src/auth.py",
+              "target": "AuthError",
+              "kind": "call",
+              "sourceSymbol": "parse_token"
+            },
+            {
+              "sourcePath": "src/auth.py",
+              "target": "header.startswith",
+              "kind": "call",
+              "sourceSymbol": "parse_token"
+            },
+            {
+              "sourcePath": "src/auth.py",
+              "target": "len",
+              "kind": "call",
+              "sourceSymbol": "parse_token"
+            },
+            {
+              "sourcePath": "src/auth.py",
+              "target": "strip",
+              "kind": "call",
+              "sourceSymbol": "parse_token"
+            },
+            {
+              "sourcePath": "src/index.ts",
+              "target": "./utils.js",
+              "kind": "import"
+            },
+            {
+              "sourcePath": "src/index.ts",
+              "target": "Greeter",
+              "kind": "class",
+              "sourceSymbol": "createGreeter"
+            },
+            {
+              "sourcePath": "src/index.ts",
+              "target": "Greeter",
+              "kind": "type",
+              "sourceSymbol": "createGreeter"
+            },
+            {
+              "sourcePath": "src/index.ts",
+              "target": "GreetingOptions",
+              "kind": "type",
+              "sourceSymbol": "Greeter.greet"
+            },
+            {
+              "sourcePath": "src/index.ts",
+              "target": "formatName",
+              "kind": "call",
+              "sourceSymbol": "Greeter.greet"
+            },
+            {
+              "sourcePath": "src/utils.ts",
+              "target": "c.toUpperCase",
+              "kind": "call",
+              "sourceSymbol": "formatName"
+            },
+            {
+              "sourcePath": "src/utils.ts",
+              "target": "value.slice",
+              "kind": "call",
+              "sourceSymbol": "truncate"
+            },
+            {
+              "sourcePath": "src/utils.ts",
+              "target": "value.trim",
+              "kind": "call",
+              "sourceSymbol": "formatName"
+            },
+            {
+              "sourcePath": "src/utils.ts",
+              "target": "value.trim().replace",
+              "kind": "call",
+              "sourceSymbol": "formatName"
+            },
+            {
+              "sourcePath": "src/utils.ts",
+              "target": "value.trim().replace(/\\s+/g, \" \").replace",
+              "kind": "call",
+              "sourceSymbol": "formatName"
+            }
+          ]
+        }
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 19
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "capturedAt": "2026-11-18T07:42:31.938Z",
+  "legacyNode": "/Users/prabeshmagar/.nvm/versions/node/v22.21.0/bin/node",
+  "legacyWrapper": "/Users/prabeshmagar/.local/bin/contextforge.mjs",
+  "fixtureRepo": "/Users/prabeshmagar/Downloads/contextforge-next/fixtures/sample-repo",
+  "fixtureDb": "/Users/prabeshmagar/Downloads/contextforge-next/fixtures/contract-index.sqlite",
+  "protocolVersion": "2025-06-18",
+  "toolCount": 26,
+  "capturedCount": 28,
+  "contextSessionIdFound": true,
+  "results": [
+    {
+      "tool": "database_status",
+      "ok": true,
+      "durationMs": 3,
+      "file": "database_status.json"
+    },
+    {
+      "tool": "database_dump",
+      "ok": true,
+      "durationMs": 6,
+      "file": "database_dump.json"
+    },
+    {
+      "tool": "list_repositories",
+      "ok": true,
+      "durationMs": 1,
+      "file": "list_repositories.json"
+    },
+    {
+      "tool": "select_repository",
+      "ok": true,
+      "durationMs": 17,
+      "file": "select_repository.json"
+    },
+    {
+      "tool": "project_overview",
+      "ok": true,
+      "durationMs": 421,
+      "file": "project_overview.json"
+    },
+    {
+      "tool": "prepare_context",
+      "ok": true,
+      "durationMs": 600,
+      "file": "prepare_context.json"
+    },
+    {
+      "tool": "search_code",
+      "ok": true,
+      "durationMs": 203,
+      "file": "search_code.json"
+    },
+    {
+      "tool": "search_symbols",
+      "ok": true,
+      "durationMs": 211,
+      "file": "search_symbols.json"
+    },
+    {
+      "tool": "get_symbol",
+      "ok": true,
+      "durationMs": 196,
+      "file": "get_symbol.json"
+    },
+    {
+      "tool": "get_file_context",
+      "ok": true,
+      "durationMs": 209,
+      "file": "get_file_context.json"
+    },
+    {
+      "tool": "get_dependencies",
+      "ok": true,
+      "durationMs": 213,
+      "file": "get_dependencies.json"
+    },
+    {
+      "tool": "get_callers",
+      "ok": true,
+      "durationMs": 199,
+      "file": "get_callers.json"
+    },
+    {
+      "tool": "get_references",
+      "ok": true,
+      "durationMs": 243,
+      "file": "get_references.json"
+    },
+    {
+      "tool": "get_tests",
+      "ok": true,
+      "durationMs": 429,
+      "file": "get_tests.json"
+    },
+    {
+      "tool": "get_git_context",
+      "ok": true,
+      "durationMs": 198,
+      "file": "get_git_context.json"
+    },
+    {
+      "tool": "get_diff_context",
+      "ok": true,
+      "durationMs": 249,
+      "file": "get_diff_context.json"
+    },
+    {
+      "tool": "get_architecture",
+      "ok": true,
+      "durationMs": 403,
+      "file": "get_architecture.json"
+    },
+    {
+      "tool": "get_knowledge_graph",
+      "ok": true,
+      "durationMs": 206,
+      "file": "get_knowledge_graph.json"
+    },
+    {
+      "tool": "get_context_delta",
+      "ok": true,
+      "durationMs": 627,
+      "file": "get_context_delta.json"
+    },
+    {
+      "tool": "find_similar_implementations",
+      "ok": true,
+      "durationMs": 199,
+      "file": "find_similar_implementations.json"
+    },
+    {
+      "tool": "benchmark_list_runs",
+      "ok": true,
+      "durationMs": 1,
+      "file": "benchmark_list_runs.json"
+    },
+    {
+      "tool": "benchmark_create_task",
+      "ok": true,
+      "durationMs": 1,
+      "file": "benchmark_create_task.json"
+    },
+    {
+      "tool": "benchmark_compare",
+      "ok": false,
+      "durationMs": 1,
+      "file": "benchmark_compare_missing_runs.json"
+    },
+    {
+      "tool": "benchmark_record_run",
+      "ok": true,
+      "durationMs": 3,
+      "file": "benchmark_record_run.json"
+    },
+    {
+      "tool": "benchmark_record_run",
+      "ok": true,
+      "durationMs": 1,
+      "file": "benchmark_record_run.json"
+    },
+    {
+      "tool": "benchmark_compare",
+      "ok": true,
+      "durationMs": 1,
+      "file": "benchmark_compare.json"
+    },
+    {
+      "tool": "invalidate_index",
+      "ok": true,
+      "durationMs": 318,
+      "file": "invalidate_index.json"
+    },
+    {
+      "tool": "index_project",
+      "ok": true,
+      "durationMs": 209,
+      "file": "index_project.json"
+    }
+  ],
+  "serverStderrTail": ""
+}

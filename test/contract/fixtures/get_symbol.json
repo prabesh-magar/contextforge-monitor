@@ -1,0 +1,54 @@
+{
+  "tool": "get_symbol",
+  "args": {
+    "symbol": "Greeter"
+  },
+  "capturedAt": "2026-11-18T07:42:28.223Z",
+  "durationMs": 196,
+  "ok": true,
+  "response": {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"symbol\": {\n    \"id\": 14,\n    \"name\": \"Greeter\",\n    \"kind\": \"class\",\n    \"startLine\": 7,\n    \"endLine\": 18,\n    \"signature\": \"export class Greeter\",\n    \"parentName\": null,\n    \"exported\": true,\n    \"hash\": \"511bf1c7ae871b9251dc5e5ed644001b0f481d400662ad4263394c2acc8da82b\",\n    \"fileId\": 6,\n    \"filePath\": \"src/index.ts\"\n  },\n  \"source\": \"export class Greeter {\\n  private readonly name: string;\\n\\n  constructor(name: string) {\\n    this.name = name;\\n  }\\n\\n  greet(options: GreetingOptions = {}): string {\\n    const base = `Hello, ${formatName(this.name)}`;\\n    return options.excited ? `${base}!` : `${base}.`;\\n  }\\n}\",\n  \"dependencies\": [\n    {\n      \"sourcePath\": \"src/index.ts\",\n      \"target\": \"Greeter\",\n      \"kind\": \"class\",\n      \"sourceSymbol\": \"createGreeter\"\n    },\n    {\n      \"sourcePath\": \"src/index.ts\",\n      \"target\": \"Greeter\",\n      \"kind\": \"type\",\n      \"sourceSymbol\": \"createGreeter\"\n    }\n  ]\n}"
+        }
+      ],
+      "structuredContent": {
+        "ok": true,
+        "result": {
+          "symbol": {
+            "id": 14,
+            "name": "Greeter",
+            "kind": "class",
+            "startLine": 7,
+            "endLine": 18,
+            "signature": "export class Greeter",
+            "parentName": null,
+            "exported": true,
+            "hash": "511bf1c7ae871b9251dc5e5ed644001b0f481d400662ad4263394c2acc8da82b",
+            "fileId": 6,
+            "filePath": "src/index.ts"
+          },
+          "source": "export class Greeter {\n  private readonly name: string;\n\n  constructor(name: string) {\n    this.name = name;\n  }\n\n  greet(options: GreetingOptions = {}): string {\n    const base = `Hello, ${formatName(this.name)}`;\n    return options.excited ? `${base}!` : `${base}.`;\n  }\n}",
+          "dependencies": [
+            {
+              "sourcePath": "src/index.ts",
+              "target": "Greeter",
+              "kind": "class",
+              "sourceSymbol": "createGreeter"
+            },
+            {
+              "sourcePath": "src/index.ts",
+              "target": "Greeter",
+              "kind": "type",
+              "sourceSymbol": "createGreeter"
+            }
+          ]
+        }
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 11
+  }
+}

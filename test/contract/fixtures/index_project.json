@@ -1,0 +1,38 @@
+{
+  "tool": "index_project",
+  "args": {
+    "force": false
+  },
+  "capturedAt": "2026-11-18T07:42:31.938Z",
+  "durationMs": 209,
+  "ok": true,
+  "response": {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"files\": 7,\n  \"symbols\": 21,\n  \"dependencies\": 14,\n  \"contentObjects\": 7,\n  \"indexedAt\": \"2026-11-18 07:42:31\",\n  \"branch\": \"main\",\n  \"head\": \"2aa5a8a077cddd8b3e5f97e700647cbd420eb2a6\",\n  \"indexed\": 0,\n  \"unchanged\": 7,\n  \"removed\": 0,\n  \"failed\": [],\n  \"durationMs\": 207.164041\n}"
+        }
+      ],
+      "structuredContent": {
+        "ok": true,
+        "result": {
+          "files": 7,
+          "symbols": 21,
+          "dependencies": 14,
+          "contentObjects": 7,
+          "indexedAt": "2026-11-18 07:42:31",
+          "branch": "main",
+          "head": "2aa5a8a077cddd8b3e5f97e700647cbd420eb2a6",
+          "indexed": 0,
+          "unchanged": 7,
+          "removed": 0,
+          "failed": [],
+          "durationMs": 207.164041
+        }
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 30
+  }
+}

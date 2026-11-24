@@ -1,0 +1,45 @@
+{
+  "tool": "search_code",
+  "args": {
+    "query": "greet",
+    "limit": 5
+  },
+  "capturedAt": "2026-11-18T07:42:27.816Z",
+  "durationMs": 203,
+  "ok": true,
+  "response": {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "[\n  {\n    \"path\": \"src/index.ts\",\n    \"line\": 14,\n    \"preview\": \"greet(options: GreetingOptions = {}): string {\",\n    \"score\": 1\n  },\n  {\n    \"path\": \"config/defaults.json\",\n    \"line\": 2,\n    \"preview\": \"\\\"greeting\\\": {\",\n    \"score\": 0.5\n  },\n  {\n    \"path\": \"docs/notes.md\",\n    \"line\": 3,\n    \"preview\": \"`Greeter` is the main entry point. It delegates name formatting to `formatName` in `src/utils.ts`.\",\n    \"score\": 0.5\n  }\n]"
+        }
+      ],
+      "structuredContent": {
+        "ok": true,
+        "result": [
+          {
+            "path": "src/index.ts",
+            "line": 14,
+            "preview": "greet(options: GreetingOptions = {}): string {",
+            "score": 1
+          },
+          {
+            "path": "config/defaults.json",
+            "line": 2,
+            "preview": "\"greeting\": {",
+            "score": 0.5
+          },
+          {
+            "path": "docs/notes.md",
+            "line": 3,
+            "preview": "`Greeter` is the main entry point. It delegates name formatting to `formatName` in `src/utils.ts`.",
+            "score": 0.5
+          }
+        ]
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 9
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "tool": "database_dump",
+  "args": {},
+  "capturedAt": "2026-11-18T07:42:26.572Z",
+  "durationMs": 6,
+  "ok": true,
+  "response": {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"source\": {\n    \"path\": \"<DB>\",\n    \"databaseBytes\": 192512,\n    \"walBytes\": 0,\n    \"totalBytes\": 192512,\n    \"pageSize\": 4096,\n    \"pageCount\": 47,\n    \"freePages\": 0\n  },\n  \"destination\": \"<PROJECT>/fixtures/dumps/contextforge-manual-2026-11-18T07-42-26-567Z.sqlite\",\n  \"snapshotBytes\": 192512,\n  \"snapshotSize\": \"188.00 KiB\"\n}"
+        }
+      ],
+      "structuredContent": {
+        "ok": true,
+        "result": {
+          "source": {
+            "path": "<DB>",
+            "databaseBytes": 192512,
+            "walBytes": 0,
+            "totalBytes": 192512,
+            "pageSize": 4096,
+            "pageCount": 47,
+            "freePages": 0
+          },
+          "destination": "<PROJECT>/fixtures/dumps/contextforge-manual-2026-11-18T07-42-26-567Z.sqlite",
+          "snapshotBytes": 192512,
+          "snapshotSize": "188.00 KiB"
+        }
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 4
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "tool": "get_tests",
+  "args": {
+    "symbol": "Greeter"
+  },
+  "capturedAt": "2026-11-18T07:42:29.517Z",
+  "durationMs": 429,
+  "ok": true,
+  "response": {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "[]"
+        }
+      ],
+      "structuredContent": {
+        "ok": true,
+        "result": []
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 16
+  }
+}
